@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./dark.svg" width="100%" alt="Mohammed Hayath, Python Backend & AI Systems Engineer. Software Development Intern at Sony India Software Centre (May 2025 to Jun 2026). Builds with FastAPI, Django, LangGraph, React, and PostgreSQL.">
+  <img src="./banner.svg" width="100%" alt="Mohammed Hayath, Python Backend & AI Systems Engineer. Software Development Intern at Sony India Software Centre (May 2025 to Jun 2026). Builds with FastAPI, Django, LangGraph, React, and PostgreSQL.">
 </p>
 
 <p align="center">

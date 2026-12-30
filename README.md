@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://amdhayath.dpdns.org/"><img src="https://img.shields.io/badge/Portfolio-Visit_Site-38BDF8?style=for-the-badge&logo=cloudflare&logoColor=white&labelColor=0B0612" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/snmdhayath/"><img src="https://img.shields.io/badge/LinkedIn-Connect-818CF8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0B0612" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR_EMAIL_HERE"><img src="https://img.shields.io/badge/Email-Say_Hello-34D399?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0612" alt="Email"/></a>
-  <a href="YOUR_RESUME_LINK_HERE"><img src="https://img.shields.io/badge/Resume-View_PDF-38BDF8?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0B0612" alt="Resume"/></a>
+  <a href="mailto:snmdhayat@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-34D399?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0612" alt="Email"/></a>
+  <a href="./resume.pdf"><img src="https://img.shields.io/badge/Resume-View_PDF-38BDF8?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=0B0612" alt="Resume"/></a>
   <img src="https://komarev.com/ghpvc/?username=amohammedhayath&style=for-the-badge&color=6366F1&label=Profile+views" alt="Profile views"/>
 </p>
 

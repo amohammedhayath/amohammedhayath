@@ -133,14 +133,6 @@ AI-driven test automation framework that blends BDD workflows with local LLM rea
 
 ---
 
-<h2 align="center">🐍 Contribution Snake</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/amohammedhayath/amohammedhayath/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my GitHub contribution graph" width="100%"/>
-</p>
-
----
-
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Random dev quote"/>
 </p>
